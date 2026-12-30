@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../Styles/style.css">
+    <link rel="icon" type="image/x-icon" href="cub.png">
+    <title>Abdulaziz</title>
+</head>
+<body>
+    <header>
+        <nav class="main-bar">
+            <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a><button onclick="changedMode()">Toggle dark mode</button></a></li>
+        </ul>
+        </nav>
+    </header>
+    <h1 class="Me"><strong>Abdulaziz — Aspiring Software Engineer | Computer Science Student </strong></h1>
+ <div class="who-am-I">
+        <p>
+            My name is Abdulaziz, and I am a junior Computer Science student at
+Minnesota State University, Mankato.
+I have experience with Python, C#, HTML, and CSS, and I enjoy building
+practical projects while continuously improving my software engineering skills.</p>
+<p>
+I am actively seeking opportunities to grow as a software engineer through internships and hands-on projects.
+</p>
+
+        </p>
+
+        <p>Projects I’ve Built<br> I’ve worked on multiple projects focused on problem-solving,
+object-oriented programming, and clean code design. </p>
+
+        <p> <a href="projects.html">→ View My Projects</a></p>
+    </div>
+
+    <script>
+        function changedMode(){
+            var element = document.body;
+            element.classList.toggle("dark-mode")
+        }
+    </script>
+</body>
+</html>
