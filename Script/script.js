@@ -15,7 +15,8 @@ const projects = [
      {
         title: "Profiler",
         description: "My work",
-        language: "HTML, CSS, JavaScript"
+        language: "HTML, CSS, JavaScript",
+        github: "https://github.com/Abdulaziz1az/Portfolio-"
     },
     {
         title: "Bank Account Managment System",
@@ -26,7 +27,8 @@ const projects = [
     {
         title: "Librayr System",
         description: "A a library system that checks in a book, checks out, and keeps track of how many books we have, how many books are in the library, and, overall, how a library system would work",
-        language: "Python"
+        language: "Python",
+        github: "https://github.com/Abdulaziz1az/Library"
     }
 ];
 let currentIndex = 0;
